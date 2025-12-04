@@ -1,0 +1,7 @@
+{
+	"Description": ["Group-level probability map of left perirhinal cortex derived from hand drawings based on gross anatomical boundaries in 200 participants from the Human Connectome Project."],
+	"SpatialRef": "fsaverage",
+	"Density": {
+		"164K": "164K vertices per hemisphere, coordinates aligned with fsaverage space",
+	},
+}

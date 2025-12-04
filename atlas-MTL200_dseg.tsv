@@ -1,0 +1,9 @@
+index	name	abbreviation	color
+1	Left temporopolar cortex	LTPC	#0072bc
+2	Left perirhinal cortex	LPRC	#d85218
+3	Left entorhinal cortex	LERC	#edb11f
+4	Left parahippocampal cortex	LPHC	#77ac2f
+5	Right temporopolar cortex	RTPC	#0072bc
+6	Right perirhinal cortex	RPRC	#d85218
+7	Right entorhinal cortex	LERC	#edb11f
+8	Right parahippocampal cortex	RPHC	#77ac2f

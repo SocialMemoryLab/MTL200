@@ -1,0 +1,9 @@
+{
+    "Description": [
+        "Discrete segmentation of regions in the medial temporal lobe, defined via maximum likelihood from the MTL200 probabilistic atlas, derived from hand drawings based on gross anatomical boundaries in 200 participants from the Human Connectome Project."
+    ],
+    "SpatialRef": "fsLR",
+    "Density": {
+        "32K": "32K vertices per hemisphere, coordinates aligned with fsLR space"
+    }
+}

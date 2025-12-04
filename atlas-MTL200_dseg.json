@@ -1,0 +1,17 @@
+{
+  "Name": "MTL200",
+  "Authors": [
+    "Ian Faul",
+    "Katie Tong",
+    "Stephen Graziose",
+    "Janis Park",
+    "Andrew Nwacha",
+    "Anisah Sahibul",
+    "Adya Agarwal",
+    "Ben Deen"
+  ],
+  "BIDSVersion": "1.10.1",
+  "License": "CC BY 4.0",
+  "ReferencesAndLinks": "(preprint link here)",
+  "Species": "Human"
+}

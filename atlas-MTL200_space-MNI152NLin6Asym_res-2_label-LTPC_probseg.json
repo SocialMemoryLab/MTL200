@@ -1,0 +1,5 @@
+{
+	"Description": ["Group-level probability map of left temporopolar cortex derived from hand drawings based on gross anatomical boundaries in 200 participants from the Human Connectome Project."],
+	"SpatialRef": "MNI152NLin6Asym",
+	"Resolution": "2mm"
+}
